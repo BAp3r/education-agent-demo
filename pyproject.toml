@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "education-assistant"
+version = "0.1.0"
+authors = ["Education Team"]
+description = "中学教育智能助手"
+license = "MIT License"
+packages = [{ include = "education_assistant" }]
+
+[tool.poetry.dependencies]
+pyarrow = ">= 5.0.0"
+openai = "*"
+python-dotenv = "*"
+
+[tool.poetry.scripts]
+education-assistant = "education_assistant.main:main"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
